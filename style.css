@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 70vw;
+    height: 80vh;
+    filter: drop-shadow(10px 10px 20px rgb(189, 79, 79));
+}
